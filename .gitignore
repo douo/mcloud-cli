@@ -1,0 +1,31 @@
+# Build artifacts
+/target/
+
+# Local transfer temp/state files
+*.part
+*.state.json
+*.mcloud.part
+*.mcloud.state.json
+
+# Local credentials & database snapshots
+*session*.json
+*.db
+*.db-wal
+*.db-shm
+
+# Agent instructions, local notes, handoffs, logs & scratch files
+Gemini.md
+GEMINI.md
+CLAUDE.md
+AGENTS.md
+HANDOFF.md
+NOTES.md
+*.log
+scratch/
+notes/
+docs/internal/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
